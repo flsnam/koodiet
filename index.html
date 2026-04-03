@@ -236,21 +236,21 @@
     <!-- Onboarding Modal -->
     <div id="onboarding" class="modal-overlay hidden">
         <div class="modal">
-            <h2>환영합니다!</h2>
+            <h2>웰 컴 투 코리니 다이어트</h2>
             <p style="text-align:center;color:var(--text-light);margin-bottom:20px;font-size:0.9rem;">
-                다이어트 & 운동 기록을 시작해볼까요?
+                괌 갈 준비 빡세게 해볼까요?
             </p>
             <div class="form-group">
                 <label class="form-label">이름 또는 별명</label>
-                <input type="text" id="ob-name" class="form-input" placeholder="예: 홍길동">
+                <input type="text" id="ob-name" class="form-input" placeholder="예: 고연우">
             </div>
             <div class="form-group">
                 <label class="form-label">현재 몸무게 (kg)</label>
-                <input type="number" id="ob-weight" class="form-input" step="0.1" placeholder="예: 75.0">
+                <input type="number" id="ob-weight" class="form-input" step="0.1" placeholder="예: 65.0" value="65.0">
             </div>
             <div class="form-group">
                 <label class="form-label">목표 몸무게 (kg)</label>
-                <input type="number" id="ob-target" class="form-input" step="0.1" placeholder="예: 65.0">
+                <input type="number" id="ob-target" class="form-input" step="0.1" placeholder="예: 55.0" value="55.0">
             </div>
             <div class="form-group">
                 <label class="form-label">목표 기한</label>
@@ -560,8 +560,7 @@
     function checkOnboarding() {
         if (!appData.profile) {
             document.getElementById('onboarding').classList.remove('hidden');
-            const d = new Date(); d.setMonth(d.getMonth() + 3);
-            document.getElementById('ob-date').value = dateKey(d);
+            document.getElementById('ob-date').value = '2026-05-01';
         } else {
             document.getElementById('onboarding').classList.add('hidden');
         }
